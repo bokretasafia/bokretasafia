@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Safia Bokreta, AI engineering student at ENSIA" width="100%">
+<img src="assets/banner.svg" alt="Safia Bokreta, AI engineer" width="100%">
 
 <br>
 
